@@ -18,11 +18,11 @@ This project not only helped me recall my previous knowledge but also allowed me
 
 1. *Clone the repository:*
    bash
-   git clone https://github.com/a1n13a1n13d4/youtube-home-clone.git
+   git clone https://github.com/a1n13a1n13d4/youtubehomeclone.git
   
 2. *Navigate to the project directory:*
    bash
-   cd youtube-home-clone
+   cd youtubehomeclone
    
 
 3. **Open index.html in your browser to view the project locally.**
