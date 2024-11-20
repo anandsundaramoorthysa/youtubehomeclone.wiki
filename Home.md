@@ -10,7 +10,7 @@ After a five-month hiatus from front-end development, I needed to brush up on my
 - *Source Material:* GitHub resources from the course, using only the images and icons
 - *Updates:* Adjusted the design to reflect the current YouTube layout with changes in the header, sidebar, and curved borders for video profiles
 - *Hosting:* Deployed the project on Vercel
-- *Live Demo:* [YouTube Home Clone](https://youtubehomeclone-2oui.vercel.app/)
+- *Live Demo:* [YouTube Home Clone](https://sa-youtubehomeclone.vercel.app/)
 
 This project not only helped me recall my previous knowledge but also allowed me to apply modern design elements to an existing concept. Feel free to explore the live demo and provide feedback.
 
